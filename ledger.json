@@ -7,9 +7,9 @@
       "track": "FW",
       "title": "Does the brain decide before you do?",
       "source": "Libet, Gleason, Wright & Pearl 1983",
-      "verdict": "WOUNDED",
-      "summary": "The timing holds; reading it as “no free will” does not.",
-      "survives": "For arbitrary, purposeless movements, a slow brain signal begins several hundred ms before the reported urge. The reported urge is not the first measurable event — but nothing shows the brain decided unconsciously, and it doesn't cover real choices.",
+      "verdict": "DEAD",
+      "summary": "The timing holds, but every view of free will predicts it, so it is not evidence that free will is absent.",
+      "survives": "A timing fact, not evidence for the thesis: for arbitrary, purposeless movements, a slow brain signal begins several hundred ms before the reported urge. Nothing shows the brain decided unconsciously, and it doesn't cover real choices.",
       "file": "days/2026-11-24.md"
     },
     {
@@ -19,9 +19,9 @@
       "track": "SIM",
       "title": "If one of three things must be true, are we simulated?",
       "source": "Bostrom 2003",
-      "verdict": "WOUNDED",
-      "summary": "The trilemma is valid logic, but it puts the odds of simulation near a third to a half, not “almost certainly”.",
-      "survives": "You can't consistently believe all three: we'll reach posthuman tech, posthumans run many ancestor simulations, and we aren't simulated. But on its own the argument gives about 1/3 (Bostrom) to just under 1/2 (Kipping) odds of simulation, not near-certainty, and it says nothing about free will.",
+      "verdict": "DEAD",
+      "summary": "The trilemma is valid logic, but it is true whether or not we are simulated, and its odds come from the starting assumptions, not from the argument.",
+      "survives": "Logic, not evidence for the thesis: you can't consistently believe all three of: we'll reach posthuman tech, posthumans run many ancestor simulations, and we aren't simulated. On its own it gives about 1/3 (Bostrom's even split) to just under 1/2 (Kipping, starting from even odds, so slightly below where it began), and it says nothing about free will.",
       "file": "days/2026-11-25.md"
     },
     {
@@ -31,9 +31,9 @@
       "track": "FW",
       "title": "Can a brain scan see your choice 10 seconds early?",
       "source": "Soon, Brass, Heinze & Haynes 2008",
-      "verdict": "WOUNDED",
-      "summary": "The early signal is real, but it is a ~60% lean, not a prediction, and your past choices predict as well.",
-      "survives": "In 12 pre-selected people, brain patterns guessed a left/right button press at about 55–60% (chance is 50%), starting about 7 s before they felt they decided. That is a small early lean, no better than guessing from their previous choices, and only the same lab has replicated it.",
+      "verdict": "DEAD",
+      "summary": "The early signal is real, but it is a ~60% lean that every view of free will allows, and past choices predict as well.",
+      "survives": "A small early lean, not evidence for the thesis: in 12 pre-selected people, brain patterns guessed a left/right button press at about 55–60% (chance is 50%), starting about 7 s before they felt they decided. That is no higher than their previous choices predict in the lab's own data, and only the same lab has replicated it.",
       "file": "days/2026-11-26.md"
     },
     {
@@ -59,6 +59,18 @@
       "summary": "Stimulating parietal cortex does make people report wanting to move, but every view of free will expects that, so it is not evidence that free will is absent.",
       "survives": "Electric current to the inferior parietal cortex can make awake patients report a feeling of wanting to move, and with more current a feeling of having moved, while their muscles stay still. The feeling of choosing comes from the brain, so it can't prove a choice caused an action, but that is expected whether or not free will exists.",
       "file": "days/2026-11-28.md"
+    },
+    {
+      "day": 6,
+      "date": "2026-11-29",
+      "id": "FW05",
+      "track": "FW",
+      "title": "Do people defend choices they never made?",
+      "source": "Johansson, Hall, Sikström & Olsson 2005",
+      "verdict": "DEAD",
+      "summary": "People really do defend choices they never made, but “free will plus fallible memory” predicts that as well as “no free will”, so it is not evidence that free will is absent.",
+      "survives": "In low-stakes choices between similar options, most covert swaps go unreported, and people's reasons for the swapped outcome look like their reasons for real choices. That shows after-the-fact reasons are unreliable, which every view of free will already expects.",
+      "file": "days/2026-11-29.md"
     }
   ]
 }
