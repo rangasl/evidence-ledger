@@ -5,8 +5,9 @@ description: The lab's daily shift — run the staff on the next claim if one is
 Unattended: never ask Ranga questions mid-shift; if something needs him, put it in the memo.
 Never commit, push or post.
 
-1. Today = `date +%F` (Asia/Colombo). Target date T = today + 1 day (entries are drafted a day
-   ahead so Ranga can review before they go live).
+1. Today = `date +%F` (Asia/Colombo). Target date T = the day after the latest file in `days/`,
+   but never earlier than today (P-003: a review delay must not skip a date). Normally that is
+   today + 1, so Ranga can review before it goes live.
 2. **Daily claim.** If `days/T.md` already exists, skip and note "pipeline already ahead".
    If the working tree has uncommitted files in `days/` or `threads/`, skip and note
    "previous draft still waiting for review" (don't pile drafts on Ranga).

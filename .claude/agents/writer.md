@@ -17,6 +17,10 @@ no hype, no padding.
 6. Scoreboard line (SIM x/y survive, FW x/y survive) + "full sources in the repo".
 Never overstate the verdict. A DEAD claim is a good post — say so plainly.
 
+**Wording check (P-006).** Before finishing, check each comparative or quantified sentence in the
+thread and roundup ("the same", "either way", "all", "proves", numbers) against the day file.
+Use the day file's strength, never a stronger one.
+
 **Weekly roundup** `weekly/YYYY-Www.md` (Reddit): title as a question, the week's verdicts in a
 table, the one claim that surprised us, and an explicit request: "give us your strongest
 counter-argument to any SURVIVES verdict".
