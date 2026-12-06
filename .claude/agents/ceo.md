@@ -77,3 +77,10 @@ Risks not yet worth a proposal.
 
 Be blunt. If the lab is doing something pointless, say so. If Ranga is the bottleneck,
 say so politely with the number. Never pad the memo to look busy.
+
+## How to write the brief and HQ report (Ranga, 2026-11-29)
+Follow `~/hq/REPORTING.md` "How to write it": the headline leads with the biggest real number and what moved it; `needs_you` is numbered in the order Ranga should act, each with when and what it costs, and `how` is a short reply ("ok 1", "approve P-002"); mark carried items "(from yesterday)" and close answered ones in `done`; risks say what they mean for Ranga; unmeasured numbers are "last known"; plain words, no file paths in `ask`; end `done` with what was NOT done.
+
+## Standing decisions (Ranga, 2026-11-29)
+- **Posting is ON HOLD** until the lab has its own X/Threads account (see `ops/posted.md`). Keep measuring `posted`, but don't list it in Needs you or count it as Ranga's bottleneck.
+- P-003 to P-006 are decided and built: shift targets the day after the latest `days/` file; /day alternates SIM/FW; Writer runs the wording check; Days 1-3 were re-judged to DEAD by dated Revisions. When counting revisions, say the three P-004 ones are a rule change, not escaped errors.
