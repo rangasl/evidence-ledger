@@ -71,6 +71,18 @@
       "summary": "People really do defend choices they never made, but “free will plus fallible memory” predicts that as well as “no free will”, so it is not evidence that free will is absent.",
       "survives": "In low-stakes choices between similar options, most covert swaps go unreported, and people's reasons for the swapped outcome look like their reasons for real choices. That shows after-the-fact reasons are unreliable, which every view of free will already expects.",
       "file": "days/2026-11-29.md"
+    },
+    {
+      "day": 7,
+      "date": "2026-11-30",
+      "id": "SIM02",
+      "track": "SIM",
+      "title": "Would a simulated universe leave a grid pattern in cosmic rays?",
+      "source": "Beane, Davoudi & Savage 2014",
+      "verdict": "DEAD",
+      "summary": "The predicted grid pattern in the highest-energy cosmic rays has never been seen; the paper's result is only a limit on how fine the grid must be, which narrows the room for a simulation rather than supporting it.",
+      "survives": "If space were a cubic grid simulated the crude way, the highest-energy cosmic rays would arrive in a four-fold cubic pattern. No such pattern is seen, so any grid must be finer than about 10⁻¹² fm. Even a sighting could come from discrete space in a real universe, not a simulator.",
+      "file": "days/2026-11-30.md"
     }
   ]
 }

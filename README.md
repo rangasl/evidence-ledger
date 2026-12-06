@@ -7,7 +7,7 @@ We publish what dies as well as what survives. Nothing is edited after the fact;
 ## Scoreboard
 | Track | Tested | Survives | Wounded | Dead | Unfalsifiable |
 |---|---|---|---|---|---|
-| SIM — Simulation | 1 | 0 | 0 | 1 | 0 |
+| SIM — Simulation | 2 | 0 | 0 | 2 | 0 |
 | FW — No free will | 5 | 0 | 0 | 5 | 0 |
 
 ## Ledger
@@ -19,6 +19,7 @@ We publish what dies as well as what survives. Nothing is edited after the fact;
 | 4 | 2026-11-27 | FW03 | Single neurons predict a movement before the urge (Fried et al. 2011) | [DEAD](days/2026-11-27.md) |
 | 5 | 2026-11-28 | FW04 | Parietal stimulation creates a felt intention to move (Desmurget et al. 2009) | [DEAD](days/2026-11-28.md) |
 | 6 | 2026-11-29 | FW05 | People defend choices they never made (choice blindness, Johansson et al. 2005) | [DEAD](days/2026-11-29.md) |
+| 7 | 2026-11-30 | SIM02 | Lattice simulation would show a direction-dependent cosmic-ray cutoff (Beane, Davoudi & Savage 2014) | [DEAD](days/2026-11-30.md) |
 
 ## Method
 Advocate and Prosecutor research each claim blind to each other. A Judge verifies every
